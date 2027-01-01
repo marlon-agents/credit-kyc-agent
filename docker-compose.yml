@@ -1,0 +1,9 @@
+services:
+  credit-kyc-agent:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      LANGCHAIN_TRACING_V2: ${LANGCHAIN_TRACING_V2:-false}
+      LANGCHAIN_API_KEY: ${LANGSMITH_API_KEY:-}
+      LANGCHAIN_PROJECT: ${LANGSMITH_PROJECT:-credit-kyc-agent}
